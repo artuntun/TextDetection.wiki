@@ -17,7 +17,7 @@ Here is the process that the algorithm go through:
 
 ![](https://github.com/artuntun/TextDetection/blob/master/pictures/swt2.png?raw=true)
 
-4. Segmentation of elements with similar stroke
+**4. Segmentation of elements with similar stroke**
 
 ![](https://github.com/artuntun/TextDetection/blob/master/pictures/segmentation.png?raw=true)
 
@@ -25,10 +25,10 @@ the segmentation is done by the algorithm blob labeling..
 
 ![](https://github.com/artuntun/TextDetection/blob/master/pictures/segmentation2.png?raw=true)
 
-5. Filtering elements, by variance of stroke, size...
+**5. Filtering elements, by variance of stroke, size...**
 
 ![](https://github.com/artuntun/TextDetection/blob/master/pictures/filtering.png?raw=true)
 
-6. Concatenate candidate letters to make words
+**6. Concatenate candidate letters to make words**
 
 ![](https://github.com/artuntun/TextDetection/blob/master/pictures/filter2.png?raw=true)
